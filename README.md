@@ -190,3 +190,12 @@ command = "./mackerel-plugin-linux-process-status --key-prefix nginx -p $(pidof 
 
 [MIT License](LICENSE)
 
+## Verify release archives
+
+Verify the build provenance of a downloaded release archive with the GitHub CLI:
+
+```sh
+gh attestation verify mackerel-plugin-linux-process-status_linux_amd64.zip --repo monitoring-forge/mackerel-plugin-linux-process-status
+```
+
+Use the downloaded archive name for other platforms. Attestations are available for releases published after this workflow was introduced.
