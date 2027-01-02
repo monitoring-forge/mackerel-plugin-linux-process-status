@@ -1,5 +1,10 @@
 # Changelog
 
+## [v0.0.22](https://github.com/monitoring-forge/mackerel-plugin-linux-process-status/compare/v0.0.21...v0.0.22) - 2027-01-02
+
+- go: bump golang.org/x/sys from 0.50.0 to 0.51.0 in the golang-x group by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-linux-process-status/pull/67
+- Sync files with `monitoring-forge/github-common` by @monitoring-forge-files-sync-action[bot] in https://github.com/monitoring-forge/mackerel-plugin-linux-process-status/pull/69
+
 ## [v0.0.21](https://github.com/monitoring-forge/mackerel-plugin-linux-process-status/compare/v0.0.20...v0.0.21) - 2026-12-29
 
 - Sync files with `monitoring-forge/github-common` by @monitoring-forge-files-sync-action[bot] in https://github.com/monitoring-forge/mackerel-plugin-linux-process-status/pull/47
